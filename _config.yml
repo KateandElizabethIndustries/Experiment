@@ -1,7 +1,7 @@
 ---
 plugins:
   - jekyll-default-layout
-theme: just-the-docs
+theme: leap-day
 author: Kate Moulden and Elizabeth Spence
 title: "Adventures in Topic Modelling: Topics Referring to Indigenous Nations in Collections Policies in ON and MB"
 description: just trying to get this to work
