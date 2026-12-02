@@ -10,19 +10,4 @@ gem "jekyll-include-cache", group: :jekyll_plugins
 gem "jekyll-sitemap", group: :jekyll_plugins
 gem "jekyll-default-layout"
 
-group :development, :test do
-  gem "html-proofer", "~> 5.2"
-
-  # Test Infrastructure
-  gem 'rack'
-  gem 'rackup'
-  gem 'rspec'
-  gem 'webrick'
-
-  # Frontend a11y tests
-  gem 'axe-core-capybara'
-  gem 'axe-core-rspec'
-  gem 'capybara'
-  gem 'capybara-screenshot'
-  gem 'selenium-webdriver'
 end
