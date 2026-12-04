@@ -1,5 +1,5 @@
 ---
-title: Starting_Out
+title: Starting Out
 date: 23 October, 2026
 ---
 
