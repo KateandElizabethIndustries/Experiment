@@ -7,6 +7,6 @@ Our website includes open notebook entries regarding our process, our topic-mode
 
 <a href="https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing">View All Our Docs!</a>
 
-![A little Voyant Action](Experiment-Website/Voyant-All-Text-K-04.jpg)
+![A little Voyant Action](Voyant-All-Text-K-04.jpg)
 
 [index](index)
