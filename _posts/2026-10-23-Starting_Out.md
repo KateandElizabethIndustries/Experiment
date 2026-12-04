@@ -6,8 +6,8 @@ date: 23 October, 2026
 These are our notes from our first couple times meeting and from when we met with Dr. Shawn Graham.
 
 ## 1. fill out the spreadsheet
-25 museums
-Manitoba and Ontario (our two home provinces - are they similar in their approach? What are their approaches?) We will compare 2010-2015 VS 2020-2026
+- 25 museums
+- Manitoba and Ontario (our two home provinces - are they similar in their approach? What are their approaches? - We will compare 2010-2015 VS 2020-2026
 June 2015 we see TRC commission recommendations
 Canada signs onto UNDRIP as an act of law in 2021
 search the internet archive for older policies
