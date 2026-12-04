@@ -7,6 +7,6 @@ Our website includes open notebook entries regarding our process, our topic-mode
 
 <a href="https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing">View All Our Docs!</a>
 
-<a href="https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing">View Our Process Notes!</a>
+<a href="[https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing](https://docs.google.com/document/d/1vsZCcivG18OKg8i9TibM_XIMM8xD2rBZZoec7nCCJOM/edit?usp=sharing)">View Our Process Notes!</a>
 
 [index](index)
