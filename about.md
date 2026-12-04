@@ -6,6 +6,6 @@ This website was built by Public Historians Elizabeth Spence and Kate Moulden as
 Our website includes open notebook entries regarding our process, our topic-modelling results, and hopefully no major bugs.
 
 Find the link to view our entire experiment documents and open notes here:
-<a href="[https://www.wikipedia.org](https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing)">Visit Our Google Drive</a>
+<a href="https://drive.google.com/drive/folders/1CTjJD-_LFPFxsjf7f9fRQH0CMN1DHM8h?usp=sharing">Visit Our Google Drive</a>
 
 [index](index)
