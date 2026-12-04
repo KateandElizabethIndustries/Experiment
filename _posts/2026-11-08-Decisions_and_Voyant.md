@@ -3,7 +3,7 @@ title: Decisions and Voyant
 date: 8 November 2026
 ---
   
-! [Voyant-All-Text-K-02.jpg](Example of result from Voyant using our whole corpus)
+! [Voyant-All-Text-K-02.jpg] (Example of result from Voyant using our whole corpus)
 - We are making the decision to not chunk up our texts. These documents do not follow a standard outline, and therefore to chunk them up would require extensive decision making for each document about what sections are comparative/harmonious 
     
 
